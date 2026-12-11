@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sweet Revolution: 3 phones on the live cloud</title>
+  <style>
+    *{box-sizing:border-box}
+    body{margin:0;background:#2b211b;color:#f5efe6;font:15px/1.45 system-ui,sans-serif}
+    header{padding:12px 16px 4px;text-align:center}
+    header b{font-size:17px}
+    header p{margin:4px 0 0;color:#d9cbb8}
+    .row{display:flex;gap:20px;overflow-x:auto;padding:12px 16px 20px;justify-content:safe center}
+    .phone{flex:none;display:flex;flex-direction:column;align-items:center;gap:6px}
+    .phone span{color:#cbbba6;font-size:14px}
+    .phone a{color:#f5c27a;font-size:13px}
+    iframe{width:390px;height:min(820px,calc(100vh - 150px));min-height:600px;border:10px solid #000;border-radius:30px;background:#fff8ee;box-shadow:0 10px 24px #0008}
+  </style>
+</head>
+<body>
+  <header>
+    <b>Sweet Revolution · 3 separate phones, one live cloud</b>
+    <p>Each phone signs in on its own. Everything you save goes to the real cloud and reaches the other phones by sync.</p>
+  </header>
+  <div class="row">
+    <div class="phone"><span>Owner phone · মালিক</span><iframe src="app/index.html?app=owner" title="Owner app"></iframe><a href="app/index.html?app=owner" target="_blank">open alone</a></div>
+    <div class="phone"><span>Kitchen phone · কারিগর</span><iframe src="app/index.html?app=karigar" title="Karigar app"></iframe><a href="app/index.html?app=karigar" target="_blank">open alone</a></div>
+    <div class="phone"><span>Outlet phone · দোকান</span><iframe src="app/index.html?app=shop" title="Shop app"></iframe><a href="app/index.html?app=shop" target="_blank">open alone</a></div>
+  </div>
+</body>
+</html>
